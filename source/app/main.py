@@ -10,6 +10,8 @@ from .config import settings
 from .data import FEED
 from .middleware import SourceBehaviorMiddleware
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Ads Transparency Source", version="1.0.0")
 app.add_middleware(SourceBehaviorMiddleware)
 
